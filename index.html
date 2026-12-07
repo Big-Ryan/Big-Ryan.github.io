@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ryan NGADJUI TOUKO : Data Engineer | Cloud & DevOps</title>
-<meta name="description" content="Portfolio de Ryan NGADJUI TOUKO - Data Engineer | Cloud & DevOps. Pipelines de données, architectures cloud, projets en production.">
+<title>Ryan NGADJUI TOUKO - Ingénieur Data | Cloud & DevOps</title>
+<meta name="description" content="Portfolio de Ryan NGADJUI TOUKO - Ingénieur Data | Cloud & DevOps. Pipelines de données batch et temps réel, déploiement en production, AWS.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ryan NGADJUI TOUKO">
-<meta property="og:title" content="Ryan NGADJUI TOUKO - Data Engineer | Cloud & DevOps">
-<meta property="og:description" content="Pipelines de données, architectures cloud et projets en production : EcoData Afrique, FloodScope. AWS Certified Cloud Practitioner.">
+<meta property="og:title" content="Ryan NGADJUI TOUKO - Ingénieur Data | Cloud & DevOps">
+<meta property="og:description" content="Pipelines de données et plateformes en production : EcoData Afrique, FloodScope. Certifié AWS Cloud Practitioner, AWS Academy Data Engineering.">
 <meta property="og:url" content="https://big-ryan.github.io/">
 <meta property="og:image" content="https://big-ryan.github.io/assets/photo.jpg">
 <meta property="og:image:width" content="1200">
@@ -107,6 +107,8 @@ nav{position:sticky;top:0;z-index:100;background:rgba(250,249,245,0.92);backdrop
 .hero-cert:hover .cert-arrow {
   color: #5aa7ea;
 }
+.hero-certs{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.hero-certs .hero-cert{margin:0}
 
 .hero-bio {
   max-width: 580px;
@@ -178,6 +180,8 @@ section{max-width:1120px;margin:0 auto;padding:4.5rem 3.5rem}
 .feature-side-item{font-size:13.5px;color:var(--ink);display:flex;gap:.6rem}
 .feature-side-item span:first-child{color:var(--rust);flex-shrink:0}
 .feature-stack{display:flex;flex-wrap:wrap;gap:5px;margin-top:.3rem}
+.feature + .feature{margin-top:4rem}
+@media(max-width:700px){.feature + .feature{margin-top:2.5rem}}
 .chip{font-size:11.5px;font-family:"IBM Plex Mono",monospace;padding:3px 8px;background:var(--paper);border:1px solid var(--line);border-radius:3px;color:var(--ink2)}
 
 /* live demo browser frame */
@@ -309,18 +313,15 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
     <p class="hero-kicker">Douala, Cameroun</p>
     <h1 class="hero-name">Ryan NGADJUI TOUKO</h1>
     
-    <div class="hero-cert-wrap">
-      <a class="hero-cert" href="https://www.credly.com/badges/5cf836fd-2a28-4b59-9427-8e1f579d4f76/linked_in_profile" target="_blank">
-        AWS Certified Cloud Practitioner <span class="cert-arrow">→</span>
-      </a>
+    <div class="hero-certs">
+      <a class="hero-cert" href="https://www.credly.com/badges/5cf836fd-2a28-4b59-9427-8e1f579d4f76/linked_in_profile" target="_blank">AWS Certified Cloud Practitioner <span class="cert-arrow">→</span></a>
+      <a class="hero-cert" href="https://www.credly.com/go/3D4RTpjr" target="_blank">AWS Academy Data Engineering <span class="cert-arrow">→</span></a>
     </div>
 
     <p class="hero-bio">
-      Élève ingénieur en dernière année (IUC Douala), spécialisé en Data Engineering - Cloud & DevOps : je conçois des pipelines de données 
-      distribués (batch et temps réel), des architectures cloud et des plateformes analytiques, avec une exigence particulière 
-      sur la fiabilité et la sécurité. Cette année, j'élargis mon profil aux objets connectés (IoT) et à la cybersécurité avancée, avec un intérêt 
-      croissant pour l'application de la donnée aux secteurs financiers émergents (FinTech, blockchain). Rigoureux, curieux, et habitué à 
-      piloter des projets de bout en bout, du cahier des charges à la mise en production.
+      Élève ingénieur en dernière année (3iL Limoges / IUC Douala), ingénieur data orienté Cloud et DevOps. Je conçois des pipelines de données
+      batch et temps réel et je les mets en production : conteneurs, CI/CD, sécurité. Team Lead sur EcoData Afrique, deux plateformes en production,
+      certifié AWS. Cette année, j'élargis mon profil à l'IoT et à la cybersécurité avancée.
     </p>
 
     <div class="hero-links">
@@ -341,17 +342,11 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
   </div>
   <div class="skills-grid">
     <div class="skill-col">
-      <p class="skill-col-label">Langages</p>
+      <p class="skill-col-label">Data sur AWS</p>
       <div class="skill-col-items">
-        <span class="skill-item">Python</span><span class="skill-item">Java</span><span class="skill-item">TypeScript</span>
-        <span class="skill-item dim">PHP</span><span class="skill-item dim">SQL / CQL</span><span class="skill-item dim">R</span>
-      </div>
-    </div>
-    <div class="skill-col">
-      <p class="skill-col-label">Frameworks</p>
-      <div class="skill-col-items">
-        <span class="skill-item">FastAPI</span><span class="skill-item">Django</span><span class="skill-item">Spring Boot</span>
-        <span class="skill-item dim">Next.js / React</span><span class="skill-item dim">Angular</span><span class="skill-item dim">Laravel</span>
+        <span class="skill-item">Amazon S3</span><span class="skill-item">AWS Glue</span><span class="skill-item">Amazon Athena</span>
+        <span class="skill-item dim">Kinesis</span><span class="skill-item dim">EMR</span><span class="skill-item dim">Redshift</span>
+        <span class="skill-item dim">Lake Formation</span><span class="skill-item dim">Step Functions</span><span class="skill-item dim">QuickSight</span>
       </div>
     </div>
     <div class="skill-col">
@@ -363,6 +358,14 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
       </div>
     </div>
     <div class="skill-col">
+      <p class="skill-col-label">Cloud & DevOps</p>
+      <div class="skill-col-items">
+        <span class="skill-item">AWS</span><span class="skill-item">Docker</span><span class="skill-item">Terraform</span>
+        <span class="skill-item dim">Kubernetes</span><span class="skill-item dim">GitHub Actions</span><span class="skill-item dim">Oracle Cloud</span>
+        <span class="skill-item dim">Grafana</span><span class="skill-item dim">Nginx / Caddy</span>
+      </div>
+    </div>
+    <div class="skill-col">
       <p class="skill-col-label">Données</p>
       <div class="skill-col-items">
         <span class="skill-item">PostgreSQL / PostGIS</span><span class="skill-item">Cassandra</span><span class="skill-item">MongoDB</span>
@@ -370,11 +373,11 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
       </div>
     </div>
     <div class="skill-col">
-      <p class="skill-col-label">Cloud & DevOps</p>
+      <p class="skill-col-label">Back-end & Web</p>
       <div class="skill-col-items">
-        <span class="skill-item">AWS</span><span class="skill-item">Docker</span><span class="skill-item">Terraform</span>
-        <span class="skill-item dim">Kubernetes</span><span class="skill-item dim">GitHub Actions</span><span class="skill-item dim">Oracle Cloud</span>
-        <span class="skill-item dim">Grafana</span><span class="skill-item dim">Nginx / Caddy</span>
+        <span class="skill-item">Python</span><span class="skill-item">SQL / CQL</span><span class="skill-item">FastAPI</span>
+        <span class="skill-item dim">Django</span><span class="skill-item dim">Java / Spring Boot</span><span class="skill-item dim">TypeScript / Next.js</span>
+        <span class="skill-item dim">Angular</span><span class="skill-item dim">PHP / Laravel</span>
       </div>
     </div>
   </div>
@@ -384,57 +387,6 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
   <div class="section-head">
     <h2 class="section-title">Projets phares</h2>
     <p class="section-note">Deux plateformes en production, pas des prototypes de démonstration.</p>
-  </div>
-
-    <div class="feature">
-    <div class="feature-top">
-      <div>
-        <p class="feature-eyebrow">En production - floodscope.duckdns.org</p>
-        <h3 class="feature-title">FloodScope</h3>
-        <p class="feature-desc">Plateforme d'observation radar satellitaire, de prévision des inondations à 72 h et de projection 2050 pour le Cameroun (Douala, Extrême-Nord). Réalisée en équipe de 5 pour le NASA Space Apps Challenge 2026 (Douala, défi « Dancing with the SARs »), où j'étais responsable du back-end et de l'infrastructure cloud : conception de l'API, sécurité, tests, CI et déploiement en production.</p>
-        <div class="feature-stats">
-          <div><p class="fstat-n">31</p><p class="fstat-l">routes API FastAPI</p></div>
-          <div><p class="fstat-n">207</p><p class="fstat-l">tests automatisés</p></div>
-          <div><p class="fstat-n">7</p><p class="fstat-l">chargeurs de données géospatiales</p></div>
-        </div>
-        <div class="feature-actions">
-          <a class="btn btn-primary" href="https://floodscope.duckdns.org" target="_blank">Voir la démo en direct</a>
-        </div>
-      </div>
-      <div class="feature-side">
-        <div>
-          <p class="feature-side-label">Ce que j'ai construit</p>
-          <div class="feature-side-list" style="margin-top:.7rem">
-            <div class="feature-side-item"><span>-</span><span>API FastAPI sur PostgreSQL/PostGIS</span></div>
-            <div class="feature-side-item"><span>-</span><span>7 chargeurs de données géospatiales avec contrôle d'intégrité</span></div>
-            <div class="feature-side-item"><span>-</span><span>Sécurité : rôles PostgreSQL séparés, Argon2id, JWT avec rotation, journal d'audit</span></div>
-            <div class="feature-side-item"><span>-</span><span>207 tests automatisés et CI GitHub Actions</span></div>
-            <div class="feature-side-item"><span>-</span><span>Déploiement sur Oracle Cloud : Docker Compose, Caddy, HTTPS</span></div>
-          </div>
-        </div>
-        <div>
-          <p class="feature-side-label">Stack</p>
-          <div class="feature-stack">
-            <span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">PostGIS</span>
-            <span class="chip">Docker Compose</span><span class="chip">Caddy</span><span class="chip">Oracle Cloud</span><span class="chip">GitHub Actions</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="demo-frame">
-      <div class="browser-chrome">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        <span class="browser-url">floodscope.duckdns.org</span>
-      </div>
-      <div class="demo-embed">
-        <iframe src="https://floodscope.duckdns.org" loading="lazy" title="Démo FloodScope" onerror="this.style.display='none';document.getElementById('demo-fallback-flood').style.display='flex'"></iframe>
-        <div class="demo-fallback" id="demo-fallback-flood" style="display:none;position:absolute;flex-direction:column;align-items:center;justify-content:center;inset:0">
-          <p style="color:#e8e6dc;font-size:15px">L'aperçu intégré n'est pas disponible ici</p>
-          <p>Certains navigateurs bloquent l'affichage d'un site tiers en cadre intégré</p>
-          <a href="https://floodscope.duckdns.org" target="_blank">Ouvrir floodscope.duckdns.org dans un nouvel onglet →</a>
-        </div>
-      </div>
-    </div>
   </div>
 
   <div class="feature">
@@ -482,6 +434,57 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
           <p style="color:#e8e6dc;font-size:15px">L'aperçu intégré n'est pas disponible ici</p>
           <p>Certains navigateurs bloquent l'affichage d'un site tiers en cadre intégré</p>
           <a href="https://ecodata.africa" target="_blank">Ouvrir ecodata.africa dans un nouvel onglet →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="feature-top">
+      <div>
+        <p class="feature-eyebrow">En production - floodscope.duckdns.org</p>
+        <h3 class="feature-title">FloodScope</h3>
+        <p class="feature-desc">Plateforme d'observation radar satellitaire, de prévision des inondations à 72 h et de projection 2050 pour le Cameroun (Douala, Extrême-Nord). Réalisée en équipe de 5 pour le NASA Space Apps Challenge 2026 (Douala, défi « Dancing with the SARs »), où j'étais responsable du back-end et de l'infrastructure cloud : conception de l'API, sécurité, tests, CI et déploiement en production.</p>
+        <div class="feature-stats">
+          <div><p class="fstat-n">31</p><p class="fstat-l">routes API FastAPI</p></div>
+          <div><p class="fstat-n">207</p><p class="fstat-l">tests automatisés</p></div>
+          <div><p class="fstat-n">7</p><p class="fstat-l">chargeurs de données géospatiales</p></div>
+        </div>
+        <div class="feature-actions">
+          <a class="btn btn-primary" href="https://floodscope.duckdns.org" target="_blank">Voir la démo en direct</a>
+        </div>
+      </div>
+      <div class="feature-side">
+        <div>
+          <p class="feature-side-label">Ce que j'ai construit</p>
+          <div class="feature-side-list" style="margin-top:.7rem">
+            <div class="feature-side-item"><span>-</span><span>API FastAPI sur PostgreSQL/PostGIS</span></div>
+            <div class="feature-side-item"><span>-</span><span>7 chargeurs de données géospatiales avec contrôle d'intégrité</span></div>
+            <div class="feature-side-item"><span>-</span><span>Sécurité : rôles PostgreSQL séparés, Argon2id, JWT avec rotation, journal d'audit</span></div>
+            <div class="feature-side-item"><span>-</span><span>207 tests automatisés et CI GitHub Actions</span></div>
+            <div class="feature-side-item"><span>-</span><span>Déploiement sur Oracle Cloud : Docker Compose, Nginx, Caddy, HTTPS</span></div>
+          </div>
+        </div>
+        <div>
+          <p class="feature-side-label">Stack</p>
+          <div class="feature-stack">
+            <span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">PostGIS</span>
+            <span class="chip">Docker Compose</span><span class="chip">Nginx</span><span class="chip">Caddy</span><span class="chip">Oracle Cloud</span><span class="chip">GitHub Actions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="demo-frame">
+      <div class="browser-chrome">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="browser-url">floodscope.duckdns.org</span>
+      </div>
+      <div class="demo-embed">
+        <iframe src="https://floodscope.duckdns.org" loading="lazy" title="Démo FloodScope" onerror="this.style.display='none';document.getElementById('demo-fallback-flood').style.display='flex'"></iframe>
+        <div class="demo-fallback" id="demo-fallback-flood" style="display:none;position:absolute;flex-direction:column;align-items:center;justify-content:center;inset:0">
+          <p style="color:#e8e6dc;font-size:15px">L'aperçu intégré n'est pas disponible ici</p>
+          <p>Certains navigateurs bloquent l'affichage d'un site tiers en cadre intégré</p>
+          <a href="https://floodscope.duckdns.org" target="_blank">Ouvrir floodscope.duckdns.org dans un nouvel onglet →</a>
         </div>
       </div>
     </div>
@@ -655,7 +658,7 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
       <div>
         <p class="exp-role">Cycle Ingénieur 3IL Limoges - 3IL5</p>
         <p class="exp-org">IUC - Institut Universitaire de la Côte</p>
-        <p class="exp-desc">Spécialisation Big Data, NoSQL, Business Intelligence, Data Mining, Objets connectés & IoT et Sécurité avancée.</p>
+        <p class="exp-desc">Spécialisation Data, Cloud & DevOps</p>
         <span class="exp-tag">Formation</span>
       </div>
     </div>
@@ -676,7 +679,7 @@ footer{border-top:1px solid #2a2b25;padding:1.6rem 3.5rem;display:flex;justify-c
 
 <footer>
   <span>© 2026 Ryan NGADJUI TOUKO</span>
-  <span>Data Engineer - Cloud & DevOps · Douala, Cameroun</span>
+  <span>Ingénieur Data - Cloud & DevOps · Douala, Cameroun</span>
 </footer>
 
 <!-- MODAL IoT Météo -->
